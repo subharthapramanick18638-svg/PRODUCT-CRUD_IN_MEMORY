@@ -1,0 +1,19 @@
+{
+  "name": "product-crud_in_memory",
+  "version": "1.0.0",
+  "description": "CRUD in memory",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "author": "Subhartha Pramanick",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb-memory-server": "^11.1.0",
+    "mongoose": "^9.6.2",
+    "nodemon": "^3.1.14"
+  }
+}
